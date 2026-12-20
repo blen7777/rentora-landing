@@ -7,7 +7,7 @@ const plans = [
     price: 'USD $20.00',
     period: '+ IVA / mes',
     features: [
-      'Hasta 7 vehículos',
+      'Hasta 10 vehículos',
       'Hasta 30 DTE / mes',
       'DTE adicional: $0.15 c/u',
       '1 sucursal',
@@ -26,7 +26,7 @@ const plans = [
     price: 'USD $49.00',
     period: '+ IVA / mes',
     features: [
-      'Hasta 10 vehículos',
+      'Hasta 20 vehículos',
       'Hasta 100 DTE / mes',
       'DTE adicional: $0.15 c/u',
       '1 sucursal',
@@ -46,7 +46,7 @@ const plans = [
     price: 'USD $99.00',
     period: '+ IVA / mes',
     features: [
-      '6–20 vehículos',
+      'Hasta 40 vehículos',
       'Hasta 400 DTE / mes',
       'DTE adicional: $0.12 c/u',
       'Gestión de flota completa',
@@ -66,7 +66,7 @@ const plans = [
     price: 'USD $179.00',
     period: '+ IVA / mes',
     features: [
-      '21–60 vehículos',
+      'Hasta 70 vehículos',
       'Hasta 700 DTE / mes',
       'DTE adicional: $0.08 c/u',
       'Reportes ejecutivos',
